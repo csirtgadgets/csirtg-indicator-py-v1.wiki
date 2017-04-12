@@ -17,3 +17,16 @@ fqdn
 >>> 
 
 ```
+
+# Basic Formatting
+```python
+>>> from csirtg_indicator.indicator import Indicator
+>>> from csirtg_indicator.format.zcsv import get_lines
+>>> i = Indicator(indicator='example.com', tlp='amber', group='everyone', tags='phishing')
+>>> for l in get_lines([i]):
+...     print(l)
+... 
+"tlp","group","lasttime","indicator","count","confidence","tags","description","rdata","provider"
+"amber","everyone","","example.com","1","","phishing","","",""
+
+```
