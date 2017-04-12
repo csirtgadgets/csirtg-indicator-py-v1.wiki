@@ -8,4 +8,6 @@ print(i.indicator)
 print(i.itype)
 for t in i.tags:
     print(t)
+
+json_blob = str(i)
 ```
