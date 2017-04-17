@@ -1,7 +1,7 @@
 # Getting Started
 A quick and easy way to generate threat indicator objects!
 
-```
+```bash
 $ [sudo] pip install csirtg-indicator
 $ csirtg-indicator --group everyone --indicator http://example.com/1.htm --tlp green --tags phishing
 {
